@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Esta es la segunda versión de este archivo ,  y estamos trabajando en la rama principal.
+=======
+Esta es la segunda ersión de este archivo ,  y estamos trabajando en la rama principal.
+>>>>>>> 6a5ca862df1964bfb542532692eeb5426ff7a200
